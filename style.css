@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.logo{
+    color: aqua;
+    font-family: arial;
+    font-size: 25px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: black;
+  color: white;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+
+.hero {
+  height: 90vh;
+  background: url("https://static.vecteezy.com/system/resources/previews/006/907/016/non_2x/glowing-light-bulb-over-labtop-of-businessman-among-the-others-that-not-bright-it-s-symbolic-of-creative-and-bright-idea-or-leadership-innovation-and-creativity-concept-free-photo.jpg") no-repeat center/cover;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+}
+
+
+.content h1 span {
+  color: orange;
+}
+
+button {
+  background: orange;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+
+.login-box {
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.login-box input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+
+.page {
+  padding: 50px;
+  text-align: center;
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 50px;
+}
+
+.card {
+  padding: 30px;
+  background: lightgray;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+
+.signup-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #222;
+}
+
+.signup-box {
+  background: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.blog-section {
+  padding: 50px;
+  text-align: center;
+}
+
+.blog-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.blog-card {
+  width: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  transition: 0.4s;
+  animation: fadeIn 1s ease;
+}
+
+.blog-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.blog-card:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
+.blog-card button {
+  margin-top: 10px;
+  background: orange;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
